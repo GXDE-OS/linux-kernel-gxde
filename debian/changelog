@@ -1,6 +1,6 @@
-linux-kernel-gxde (2026.12.02) UNRELEASED; urgency=medium
+linux-kernel-gxde (2026.12.04) UNRELEASED; urgency=medium
 
-  * 更新 6.6.163、6.18.65、7.3.7 内核
+  * 更新 6.6.163、6.18.66、7.3.7 内核
   * 更新盘古m900内核
 
- -- gfdgd_xi <3025613752@qq.com>  Wed, 02 Dec 2026 19:37:09 +0800
+ -- gfdgd_xi <3025613752@qq.com>  Fri, 04 Dec 2026 21:16:36 +0800
