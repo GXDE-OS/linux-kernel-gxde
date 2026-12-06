@@ -196,3 +196,13 @@ Depends:
  linux-headers-5.4.18-hw15-pangu,
  gxde-disable-security-boot,
 Description: GXDE Kernel For Pangu m900 soc
+
+Package: linux-kernel-charlotte-arm64
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ linux-image-6.18.66-charlotte-gxde,
+ linux-headers-6.18.66-charlotte-gxde,
+Description: GXDE mainline kernel for QHW-100 (Kirin 9000C)
+

@@ -21,6 +21,7 @@ GXDE OS 的 Linux 内核元包（meta package）源码仓库，用于按「内�
 | 旧稳定（oldstable） | `linux-kernel-oldstable-gxde-<arch>` | 旧稳定分支，兼容性优先 |
 | 测试（testing） | `linux-kernel-testing-gxde-<arch>` | 新特性验证用，不建议生产环境使用 |
 | 专用 | `linux-kernel-pangu-m900-arm64` | 盘古 M900 平台，额外依赖 `gxde-disable-security-boot` |
+| 专用 | `linux-kernel-charlotte-arm64` | 麒麟 9000C（QHW-100/charlotte）主线内核 |
 
 ## 支持的架构
 
