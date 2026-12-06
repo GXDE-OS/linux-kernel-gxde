@@ -1,3 +1,10 @@
+linux-kernel-gxde (2026.12.06) UNRELEASED; urgency=medium
+
+  * 新增麒麟 9000C（charlotte）主线内核元包，依赖
+    linux-image-6.18.66-charlotte-gxde 与对应 headers
+
+ -- meixu0 <zqjmdhz@gmail.com>  Sun, 06 Dec 2026 17:00:00 +0800
+
 linux-kernel-gxde (2026.12.04) UNRELEASED; urgency=medium
 
   * 更新 6.6.163、6.18.66、7.3.7 内核
