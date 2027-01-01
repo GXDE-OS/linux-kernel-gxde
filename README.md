@@ -29,7 +29,6 @@ GXDE OS 的 Linux 内核元包（meta package）源码仓库，用于按「内�
 
 | 架构 | 稳定 | 旧稳定 | 测试 | 包名示例 |
 | --- | :---: | :---: | :---: | --- |
-| `i386` | ✓ | ✓ | ✓ | `linux-kernel-gxde-i386` |
 | `amd64` | ✓ | ✓ | ✓ | `linux-kernel-gxde-amd64` |
 | `arm64` | ✓ | ✓ | ✓ | `linux-kernel-gxde-arm64` |
 | `loong64` | ✓ | ✓ | ✓ | `linux-kernel-gxde-loong64` |

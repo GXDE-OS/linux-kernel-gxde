@@ -9,14 +9,6 @@ Standards-Version: 4.6.2
 Homepage: https://gitee.com/GXDE-OS/linux-kernel-gxde
 
 
-Package: linux-kernel-gxde-i386
-Architecture: i386
-Depends:
- ${shlibs:Depends},
- ${misc:Depends},
- linux-image-6.18.70-i386-gxde-desktop,
- linux-headers-6.18.70-i386-gxde-desktop,
-Description: GXDE Kernel For i386
 
 Package: linux-kernel-gxde-amd64
 Architecture: amd64
@@ -69,14 +61,6 @@ Depends:
  linux-headers-6.18.70-riscv64-gxde-desktop
 Description: GXDE Kernel For riscv64
 
-Package: linux-kernel-oldstable-gxde-i386
-Architecture: i386
-Depends:
- ${shlibs:Depends},
- ${misc:Depends},
- linux-image-6.6.167-i386-gxde-desktop,
- linux-headers-6.6.167-i386-gxde-desktop,
-Description: GXDE Kernel For i386
 
 Package: linux-kernel-oldstable-gxde-amd64
 Architecture: amd64
@@ -127,14 +111,6 @@ Depends:
  linux-headers-6.6.167-riscv64-gxde-desktop,
 Description: GXDE Oldstable Kernel For riscv64
 
-Package: linux-kernel-testing-gxde-i386
-Architecture: i386
-Depends:
- ${shlibs:Depends},
- ${misc:Depends},
- linux-headers-7.3.11-i386-gxde-desktop,
- linux-image-7.3.11-i386-gxde-desktop,
-Description: GXDE Kernel For i386
 
 Package: linux-kernel-testing-gxde-amd64
 Architecture: amd64
